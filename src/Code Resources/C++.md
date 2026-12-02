@@ -4,3 +4,4 @@
 
 [Codecademy Courses](https://www.codecademy.com/catalog/language/c-plus-plus)
 
+[Programming Electronics Academy Walkthrough](https://www.youtube.com/watch?v=BLrHTHUjPuw)
